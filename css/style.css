@@ -1,0 +1,27 @@
+p1 {
+    color: red;
+    font-size: large;
+    font-style: oblique;
+}
+div p span{
+    color: rgb(177, 114, 41);
+    font-size: medium;
+}
+#importante
+{
+    color: #b7156e;
+    font-style: oblique;
+    font-family: 'Times New Roman', Times, serif;
+}
+.destacado
+{
+    color: #b2b642;
+}
+.visto 
+{
+    color: #5759bb;
+}
+
+.visto:hover {
+    color: #b730b7;
+}
